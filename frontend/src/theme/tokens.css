@@ -1,0 +1,126 @@
+/*
+  PosePilot Studio — design tokens.
+
+  Design plan (per frontend-design skill):
+  Color — pure grayscale, no hue anywhere, including no "dark mode with a tinted accent."
+    --black-0:  #0a0a0a  page background
+    --black-1:  #121212  panel background
+    --black-2:  #1a1a1a  raised/hover surface
+    --line-0:   #262626  hairline borders
+    --line-1:   #3a3a3a  stronger borders / active outlines
+    --white-0:  #f2f2f0  primary text / primary signal (slightly warm-neutral, not pure #fff,
+                         so it doesn't glare against true black)
+    --white-1:  #a8a8a4  secondary text
+    --white-2:  #6e6e6a  tertiary / disabled text
+    --signal:   #ffffff  reserved ONLY for live data (skeleton lines, confidence, waveforms) —
+                         never for chrome — so the eye reads "this is the measured thing."
+  Type — Space Grotesk (display: has a technical, slightly mechanical character that fits
+    "animation technology" without being a generic grotesk) + IBM Plex Sans (UI/body) + IBM Plex
+    Mono (ONLY for genuinely tabular/numeric data: timecodes, frame counts, coordinates, FPS —
+    this is real data in this domain, not a decorative "tech" tell).
+  Layout — a tool shell (top bar + left tool rail + main viewport + right inspector), like a
+    compositing/edit suite, because the brief is explicitly a professional tool, not a landing
+    page. Sharp corners (1-2px radius max), hairline 1px borders instead of shadows — shadows on
+    flat panels is the generic "SaaS card" tell this skill warns about.
+*/
+
+:root {
+  --black-0: #0a0a0a;
+  --black-1: #121212;
+  --black-2: #1a1a1a;
+  --black-3: #222222;
+  --line-0: #262626;
+  --line-1: #3a3a3a;
+  --white-0: #f2f2f0;
+  --white-1: #a8a8a4;
+  --white-2: #6e6e6a;
+  --signal: #ffffff;
+  --signal-dim: #707070;
+  --danger: #e8e8e8; /* kept grayscale even for "alert" states: weight + icon convey severity,
+                         not hue, so the monochrome rule has no exception */
+
+  --font-display: "Space Grotesk", "Arial Narrow", sans-serif;
+  --font-body: "IBM Plex Sans", -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--black-0);
+  color: var(--white-0);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+button {
+  font-family: var(--font-body);
+  background: var(--black-2);
+  color: var(--white-0);
+  border: 1px solid var(--line-0);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+button:hover:not(:disabled) { border-color: var(--line-1); background: var(--black-3); }
+button:disabled { opacity: 0.35; cursor: not-allowed; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 1px solid var(--signal);
+  outline-offset: 2px;
+}
+
+button.primary {
+  background: var(--white-0);
+  color: var(--black-0);
+  border-color: var(--white-0);
+  font-weight: 500;
+}
+button.primary:hover:not(:disabled) { background: var(--white-1); border-color: var(--white-1); }
+
+select, input[type="range"] { accent-color: var(--white-0); }
+select {
+  background: var(--black-2); color: var(--white-0); border: 1px solid var(--line-0);
+  border-radius: var(--radius-sm); padding: var(--space-1) var(--space-2); font-size: 13px;
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--black-1); }
+::-webkit-scrollbar-thumb { background: var(--line-1); border-radius: var(--radius-sm); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}

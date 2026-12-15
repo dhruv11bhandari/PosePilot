@@ -1,0 +1,1 @@
+Drop a reproducible sample character + motion pair here when you have one verified in your own Blender install (see ../scripts/retarget_and_export.py's header for why none is bundled from this build).

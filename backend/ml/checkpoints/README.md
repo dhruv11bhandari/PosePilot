@@ -1,0 +1,1 @@
+PosePilot's own trained checkpoints go in the repository-root models/ directory (see core/config.py::MODELS_DIR), not here. This folder is reserved for future per-component checkpoints (e.g. a per-joint ML variant - see documentation/RESEARCH.md §7).

@@ -1,0 +1,3358 @@
+{
+  "before": {
+    "frame_count": 394,
+    "duration_sec": 15.76,
+    "mean_confidence": 0.9608290195465088,
+    "jitter_score": 10.423065396025777,
+    "mean_joint_velocity": {
+      "Hips": 0.0007772539021860368,
+      "Spine": 0.08770996666168274,
+      "Chest": 0.175374912627533,
+      "Neck": 0.19778046014524883,
+      "Head": 0.23216863255238698,
+      "LeftShoulder": 0.20570431932627323,
+      "LeftElbow": 0.37901953491027734,
+      "LeftWrist": 0.5427482229879665,
+      "RightShoulder": 0.18897592933224466,
+      "RightElbow": 0.4096601259596835,
+      "RightWrist": 0.6051651445704366,
+      "LeftHip": 0.048336284780558104,
+      "LeftKnee": 0.3743872304002608,
+      "LeftAnkle": 0.8981782910674054,
+      "LeftToe": 1.0652760755138349,
+      "RightHip": 0.04742840796899343,
+      "RightKnee": 0.3629063355930263,
+      "RightAnkle": 0.9242620775050621,
+      "RightToe": 1.0841044776028184
+    },
+    "mean_joint_acceleration": {
+      "Hips": 0.010571723778688983,
+      "Spine": 1.4204759239975533,
+      "Chest": 2.837837381798982,
+      "Neck": 3.1091990699840304,
+      "Head": 3.589151062775725,
+      "LeftShoulder": 3.6754101742919403,
+      "LeftElbow": 5.874733835090009,
+      "LeftWrist": 9.317128885026813,
+      "RightShoulder": 3.3443638895340455,
+      "RightElbow": 6.641042636953256,
+      "RightWrist": 10.828421885138235,
+      "LeftHip": 0.7379288071598669,
+      "LeftKnee": 6.855580305236245,
+      "LeftAnkle": 12.689309142681246,
+      "LeftToe": 15.099220753169908,
+      "RightHip": 0.7252711414325236,
+      "RightKnee": 6.066799414613601,
+      "RightAnkle": 14.133865022228152,
+      "RightToe": 17.552565148828297
+    },
+    "bone_length_cv": {
+      "Spine": 0.015565036061574599,
+      "Chest": 0.015565035112537842,
+      "Neck": 0.02764593989764985,
+      "Head": 0.027645935595002193,
+      "LeftShoulder": 0.016189666654141663,
+      "LeftElbow": 0.06501296838171014,
+      "LeftWrist": 0.09196613632852259,
+      "RightShoulder": 0.016189666654141663,
+      "RightElbow": 0.059548541276464355,
+      "RightWrist": 0.08772062286436615,
+      "LeftHip": 0.013281024080703764,
+      "LeftKnee": 0.02682392138158238,
+      "LeftAnkle": 0.04394434257382855,
+      "LeftToe": 0.13517271205046674,
+      "RightHip": 0.013281024080703764,
+      "RightKnee": 0.021575596690906453,
+      "RightAnkle": 0.03464680240051153,
+      "RightToe": 0.13408921931291895
+    },
+    "discontinuity_count": 1,
+    "foot_sliding_mm_equiv": {
+      "LeftAnkle": 0.0795552150812,
+      "LeftToe": 0.06381171522662044,
+      "RightAnkle": 0.11580157521530055,
+      "RightToe": 0.13845548266544938
+    },
+    "constraint_violations": [
+      {
+        "frame_index": 183,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.193 deviates 15% from median 0.228"
+      },
+      {
+        "frame_index": 185,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.193 deviates 16% from median 0.228"
+      },
+      {
+        "frame_index": 186,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.192 deviates 16% from median 0.228"
+      },
+      {
+        "frame_index": 257,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 17% from median 0.228"
+      },
+      {
+        "frame_index": 258,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.191 deviates 16% from median 0.228"
+      },
+      {
+        "frame_index": 259,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.193 deviates 15% from median 0.228"
+      },
+      {
+        "frame_index": 260,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.194 deviates 15% from median 0.228"
+      },
+      {
+        "frame_index": 261,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.194 deviates 15% from median 0.228"
+      },
+      {
+        "frame_index": 336,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.190 deviates 17% from median 0.228"
+      },
+      {
+        "frame_index": 372,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.187 deviates 18% from median 0.228"
+      },
+      {
+        "frame_index": 373,
+        "joint": "LeftElbow",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 17% from median 0.228"
+      },
+      {
+        "frame_index": 1,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.187 deviates 22% from median 0.238"
+      },
+      {
+        "frame_index": 38,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.276 deviates 16% from median 0.238"
+      },
+      {
+        "frame_index": 39,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.281 deviates 18% from median 0.238"
+      },
+      {
+        "frame_index": 43,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.277 deviates 16% from median 0.238"
+      },
+      {
+        "frame_index": 113,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.282 deviates 18% from median 0.238"
+      },
+      {
+        "frame_index": 149,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 23% from median 0.238"
+      },
+      {
+        "frame_index": 150,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 22% from median 0.238"
+      },
+      {
+        "frame_index": 174,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 23% from median 0.238"
+      },
+      {
+        "frame_index": 175,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.200 deviates 16% from median 0.238"
+      },
+      {
+        "frame_index": 176,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 23% from median 0.238"
+      },
+      {
+        "frame_index": 177,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.193 deviates 19% from median 0.238"
+      },
+      {
+        "frame_index": 182,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.196 deviates 18% from median 0.238"
+      },
+      {
+        "frame_index": 183,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 44% from median 0.238"
+      },
+      {
+        "frame_index": 184,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.098 deviates 59% from median 0.238"
+      },
+      {
+        "frame_index": 185,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.096 deviates 60% from median 0.238"
+      },
+      {
+        "frame_index": 220,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.197 deviates 17% from median 0.238"
+      },
+      {
+        "frame_index": 221,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.192 deviates 19% from median 0.238"
+      },
+      {
+        "frame_index": 293,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.188 deviates 21% from median 0.238"
+      },
+      {
+        "frame_index": 294,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.195 deviates 18% from median 0.238"
+      },
+      {
+        "frame_index": 331,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 21% from median 0.238"
+      },
+      {
+        "frame_index": 332,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 21% from median 0.238"
+      },
+      {
+        "frame_index": 372,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.147 deviates 38% from median 0.238"
+      },
+      {
+        "frame_index": 17,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.175 deviates 24% from median 0.232"
+      },
+      {
+        "frame_index": 18,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 21% from median 0.232"
+      },
+      {
+        "frame_index": 19,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.191 deviates 18% from median 0.232"
+      },
+      {
+        "frame_index": 56,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.193 deviates 17% from median 0.232"
+      },
+      {
+        "frame_index": 57,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.195 deviates 16% from median 0.232"
+      },
+      {
+        "frame_index": 72,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.267 deviates 15% from median 0.232"
+      },
+      {
+        "frame_index": 95,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.191 deviates 18% from median 0.232"
+      },
+      {
+        "frame_index": 96,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.188 deviates 19% from median 0.232"
+      },
+      {
+        "frame_index": 171,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.195 deviates 16% from median 0.232"
+      },
+      {
+        "frame_index": 174,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.194 deviates 17% from median 0.232"
+      },
+      {
+        "frame_index": 189,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 18% from median 0.232"
+      },
+      {
+        "frame_index": 207,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.195 deviates 16% from median 0.232"
+      },
+      {
+        "frame_index": 226,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.192 deviates 17% from median 0.232"
+      },
+      {
+        "frame_index": 263,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.171 deviates 26% from median 0.232"
+      },
+      {
+        "frame_index": 264,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.232"
+      },
+      {
+        "frame_index": 306,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.196 deviates 16% from median 0.232"
+      },
+      {
+        "frame_index": 307,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.192 deviates 17% from median 0.232"
+      },
+      {
+        "frame_index": 336,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.173 deviates 26% from median 0.232"
+      },
+      {
+        "frame_index": 372,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.149 deviates 36% from median 0.232"
+      },
+      {
+        "frame_index": 373,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.177 deviates 24% from median 0.232"
+      },
+      {
+        "frame_index": 374,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.172 deviates 26% from median 0.232"
+      },
+      {
+        "frame_index": 376,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.193 deviates 17% from median 0.232"
+      },
+      {
+        "frame_index": 377,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.194 deviates 16% from median 0.232"
+      },
+      {
+        "frame_index": 378,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.195 deviates 16% from median 0.232"
+      },
+      {
+        "frame_index": 245,
+        "joint": "LeftAnkle",
+        "kind": "bone_length",
+        "detail": "length 0.418 deviates 15% from median 0.362"
+      },
+      {
+        "frame_index": 246,
+        "joint": "LeftAnkle",
+        "kind": "bone_length",
+        "detail": "length 0.423 deviates 17% from median 0.362"
+      },
+      {
+        "frame_index": 247,
+        "joint": "LeftAnkle",
+        "kind": "bone_length",
+        "detail": "length 0.424 deviates 17% from median 0.362"
+      },
+      {
+        "frame_index": 17,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.138 deviates 16% from median 0.164"
+      },
+      {
+        "frame_index": 18,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.138 deviates 16% from median 0.164"
+      },
+      {
+        "frame_index": 19,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 20,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 21,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 22,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 20% from median 0.164"
+      },
+      {
+        "frame_index": 23,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 20% from median 0.164"
+      },
+      {
+        "frame_index": 24,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 18% from median 0.164"
+      },
+      {
+        "frame_index": 25,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.138 deviates 16% from median 0.164"
+      },
+      {
+        "frame_index": 54,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 19% from median 0.164"
+      },
+      {
+        "frame_index": 55,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 56,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 24% from median 0.164"
+      },
+      {
+        "frame_index": 57,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 22% from median 0.164"
+      },
+      {
+        "frame_index": 58,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 59,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 24% from median 0.164"
+      },
+      {
+        "frame_index": 60,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 26% from median 0.164"
+      },
+      {
+        "frame_index": 61,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 27% from median 0.164"
+      },
+      {
+        "frame_index": 62,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 22% from median 0.164"
+      },
+      {
+        "frame_index": 63,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 64,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 91,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 92,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 93,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 94,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 19% from median 0.164"
+      },
+      {
+        "frame_index": 95,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.135 deviates 18% from median 0.164"
+      },
+      {
+        "frame_index": 96,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 19% from median 0.164"
+      },
+      {
+        "frame_index": 97,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 98,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 20% from median 0.164"
+      },
+      {
+        "frame_index": 99,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 20% from median 0.164"
+      },
+      {
+        "frame_index": 100,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 22% from median 0.164"
+      },
+      {
+        "frame_index": 101,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 129,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 130,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.137 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 131,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 22% from median 0.164"
+      },
+      {
+        "frame_index": 132,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 133,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 134,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 30% from median 0.164"
+      },
+      {
+        "frame_index": 135,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 25% from median 0.164"
+      },
+      {
+        "frame_index": 136,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 137,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 20% from median 0.164"
+      },
+      {
+        "frame_index": 138,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 18% from median 0.164"
+      },
+      {
+        "frame_index": 168,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 169,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 19% from median 0.164"
+      },
+      {
+        "frame_index": 170,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 25% from median 0.164"
+      },
+      {
+        "frame_index": 171,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 172,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 22% from median 0.164"
+      },
+      {
+        "frame_index": 173,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 20% from median 0.164"
+      },
+      {
+        "frame_index": 174,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 175,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 22% from median 0.164"
+      },
+      {
+        "frame_index": 205,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.137 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 206,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.139 deviates 15% from median 0.164"
+      },
+      {
+        "frame_index": 207,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.137 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 208,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 26% from median 0.164"
+      },
+      {
+        "frame_index": 209,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.110 deviates 33% from median 0.164"
+      },
+      {
+        "frame_index": 210,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.113 deviates 31% from median 0.164"
+      },
+      {
+        "frame_index": 211,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 18% from median 0.164"
+      },
+      {
+        "frame_index": 240,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 19% from median 0.164"
+      },
+      {
+        "frame_index": 241,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 242,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 26% from median 0.164"
+      },
+      {
+        "frame_index": 243,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 25% from median 0.164"
+      },
+      {
+        "frame_index": 244,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.099 deviates 40% from median 0.164"
+      },
+      {
+        "frame_index": 245,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.089 deviates 46% from median 0.164"
+      },
+      {
+        "frame_index": 246,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.079 deviates 52% from median 0.164"
+      },
+      {
+        "frame_index": 247,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.092 deviates 44% from median 0.164"
+      },
+      {
+        "frame_index": 248,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.108 deviates 34% from median 0.164"
+      },
+      {
+        "frame_index": 277,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 17% from median 0.164"
+      },
+      {
+        "frame_index": 278,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 25% from median 0.164"
+      },
+      {
+        "frame_index": 279,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 280,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 26% from median 0.164"
+      },
+      {
+        "frame_index": 281,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.108 deviates 34% from median 0.164"
+      },
+      {
+        "frame_index": 282,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.085 deviates 48% from median 0.164"
+      },
+      {
+        "frame_index": 283,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.096 deviates 42% from median 0.164"
+      },
+      {
+        "frame_index": 284,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.111 deviates 32% from median 0.164"
+      },
+      {
+        "frame_index": 285,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 18% from median 0.164"
+      },
+      {
+        "frame_index": 316,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 21% from median 0.164"
+      },
+      {
+        "frame_index": 317,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 26% from median 0.164"
+      },
+      {
+        "frame_index": 318,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.111 deviates 32% from median 0.164"
+      },
+      {
+        "frame_index": 319,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.104 deviates 36% from median 0.164"
+      },
+      {
+        "frame_index": 320,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.093 deviates 43% from median 0.164"
+      },
+      {
+        "frame_index": 321,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.074 deviates 55% from median 0.164"
+      },
+      {
+        "frame_index": 322,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 30% from median 0.164"
+      },
+      {
+        "frame_index": 351,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.139 deviates 15% from median 0.164"
+      },
+      {
+        "frame_index": 352,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 353,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 27% from median 0.164"
+      },
+      {
+        "frame_index": 354,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.109 deviates 33% from median 0.164"
+      },
+      {
+        "frame_index": 355,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.101 deviates 39% from median 0.164"
+      },
+      {
+        "frame_index": 356,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.100 deviates 39% from median 0.164"
+      },
+      {
+        "frame_index": 357,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.099 deviates 40% from median 0.164"
+      },
+      {
+        "frame_index": 358,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.106 deviates 35% from median 0.164"
+      },
+      {
+        "frame_index": 359,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.139 deviates 15% from median 0.164"
+      },
+      {
+        "frame_index": 390,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 22% from median 0.164"
+      },
+      {
+        "frame_index": 391,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 23% from median 0.164"
+      },
+      {
+        "frame_index": 392,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.117 deviates 29% from median 0.164"
+      },
+      {
+        "frame_index": 393,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.112 deviates 32% from median 0.164"
+      },
+      {
+        "frame_index": 0,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 1,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 2,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 3,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 4,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 13,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 14,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 15,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 16,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 17,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 51,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 52,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 53,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 54,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 56,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 78,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 79,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 80,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 81,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 89,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 90,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 91,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 92,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 112,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 114,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 115,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 116,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 117,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 118,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 119,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 126,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 127,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 128,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 129,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.187 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 130,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 131,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 132,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 153,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 154,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 155,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 156,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 164,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 165,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 166,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 167,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 168,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.190 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 169,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 170,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 171,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 186,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 187,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 188,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 189,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 190,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 191,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 192,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 193,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 201,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 202,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 203,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 204,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 205,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 206,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 207,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 220,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 221,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 222,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 223,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.114 deviates 27% from median 0.155"
+      },
+      {
+        "frame_index": 224,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.109 deviates 30% from median 0.155"
+      },
+      {
+        "frame_index": 225,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.111 deviates 28% from median 0.155"
+      },
+      {
+        "frame_index": 226,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.116 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 227,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.117 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 228,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 229,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 230,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 237,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 238,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 239,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 240,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 241,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 243,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 259,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 260,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 261,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 262,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 263,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 264,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 265,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 266,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 274,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 275,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.187 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 276,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 277,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.188 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 278,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.187 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 279,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 295,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 296,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 297,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 298,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.117 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 299,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.113 deviates 27% from median 0.155"
+      },
+      {
+        "frame_index": 300,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.114 deviates 27% from median 0.155"
+      },
+      {
+        "frame_index": 301,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 302,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 303,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 312,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 313,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 314,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 333,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 334,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 335,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.110 deviates 29% from median 0.155"
+      },
+      {
+        "frame_index": 336,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.116 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 337,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.113 deviates 27% from median 0.155"
+      },
+      {
+        "frame_index": 338,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 339,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 340,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 348,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 349,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.192 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 350,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 351,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 352,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 370,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 371,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 372,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 373,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 374,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 375,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 376,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 386,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 387,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 388,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 389,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 390,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 391,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      }
+    ],
+    "notes": []
+  },
+  "after": {
+    "frame_count": 394,
+    "duration_sec": 15.76,
+    "mean_confidence": 0.9608290195465088,
+    "jitter_score": 2.5703490246087313,
+    "mean_joint_velocity": {
+      "Hips": 0.00043177661612431333,
+      "Spine": 0.041846531718676236,
+      "Chest": 0.08481914479153108,
+      "Neck": 0.09667776646045259,
+      "Head": 0.12003597048900756,
+      "LeftShoulder": 0.11798860744672454,
+      "LeftElbow": 0.22723544619476357,
+      "LeftWrist": 0.311376059531863,
+      "RightShoulder": 0.10041593054432403,
+      "RightElbow": 0.2396282923365305,
+      "RightWrist": 0.33019318458089975,
+      "LeftHip": 0.028605964585847982,
+      "LeftKnee": 0.19688214390032788,
+      "LeftAnkle": 0.5880363750162766,
+      "LeftToe": 0.7158375477399394,
+      "RightHip": 0.027998939088278635,
+      "RightKnee": 0.1974045422949313,
+      "RightAnkle": 0.6308944130618939,
+      "RightToe": 0.7566338810445693
+    },
+    "mean_joint_acceleration": {
+      "Hips": 0.0023669424298149062,
+      "Spine": 0.26478920726408134,
+      "Chest": 0.5472706146254606,
+      "Neck": 0.6216012863300476,
+      "Head": 0.6846295790226781,
+      "LeftShoulder": 0.7544094769917618,
+      "LeftElbow": 1.4930036700174667,
+      "LeftWrist": 2.0803797309319987,
+      "RightShoulder": 0.6124559223774801,
+      "RightElbow": 1.4567701940230913,
+      "RightWrist": 2.7011041028358913,
+      "LeftHip": 0.1546491370187732,
+      "LeftKnee": 1.5264202244957994,
+      "LeftAnkle": 4.366010232700915,
+      "LeftToe": 5.590247887134703,
+      "RightHip": 0.15209160832603116,
+      "RightKnee": 1.4465166886956407,
+      "RightAnkle": 4.784813591605289,
+      "RightToe": 6.079823730825471
+    },
+    "bone_length_cv": {
+      "Spine": 0.01321653926300793,
+      "Chest": 0.01332876032037629,
+      "Neck": 0.021171325799881742,
+      "Head": 0.021262160707459857,
+      "LeftShoulder": 0.012631780365860714,
+      "LeftElbow": 0.05337022757944174,
+      "LeftWrist": 0.0727820444493926,
+      "RightShoulder": 0.012870652003996653,
+      "RightElbow": 0.05193793674764496,
+      "RightWrist": 0.07140947010709874,
+      "LeftHip": 0.01204850876806566,
+      "LeftKnee": 0.021862698471804397,
+      "LeftAnkle": 0.035573696095009065,
+      "LeftToe": 0.12143623513520033,
+      "RightHip": 0.012048742168085632,
+      "RightKnee": 0.01515131690772807,
+      "RightAnkle": 0.028856638239966606,
+      "RightToe": 0.13144468774811938
+    },
+    "discontinuity_count": 0,
+    "foot_sliding_mm_equiv": {
+      "LeftAnkle": 0.0180303156375885,
+      "LeftToe": 0.0621183889452368,
+      "RightAnkle": 0.031328221783041954,
+      "RightToe": 0.12524528987705708
+    },
+    "constraint_violations": [
+      {
+        "frame_index": 176,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.196 deviates 16% from median 0.234"
+      },
+      {
+        "frame_index": 177,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.194 deviates 17% from median 0.234"
+      },
+      {
+        "frame_index": 178,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.197 deviates 16% from median 0.234"
+      },
+      {
+        "frame_index": 183,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 22% from median 0.234"
+      },
+      {
+        "frame_index": 184,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.153 deviates 35% from median 0.234"
+      },
+      {
+        "frame_index": 185,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 43% from median 0.234"
+      },
+      {
+        "frame_index": 186,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.153 deviates 35% from median 0.234"
+      },
+      {
+        "frame_index": 187,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.170 deviates 27% from median 0.234"
+      },
+      {
+        "frame_index": 188,
+        "joint": "LeftWrist",
+        "kind": "bone_length",
+        "detail": "length 0.190 deviates 19% from median 0.234"
+      },
+      {
+        "frame_index": 192,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.192 deviates 15% from median 0.226"
+      },
+      {
+        "frame_index": 193,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 16% from median 0.226"
+      },
+      {
+        "frame_index": 265,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.191 deviates 16% from median 0.226"
+      },
+      {
+        "frame_index": 266,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 16% from median 0.226"
+      },
+      {
+        "frame_index": 267,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.189 deviates 16% from median 0.226"
+      },
+      {
+        "frame_index": 339,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 18% from median 0.226"
+      },
+      {
+        "frame_index": 340,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 18% from median 0.226"
+      },
+      {
+        "frame_index": 341,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 18% from median 0.226"
+      },
+      {
+        "frame_index": 342,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.191 deviates 16% from median 0.226"
+      },
+      {
+        "frame_index": 374,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.226"
+      },
+      {
+        "frame_index": 375,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.226"
+      },
+      {
+        "frame_index": 376,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 21% from median 0.226"
+      },
+      {
+        "frame_index": 377,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 21% from median 0.226"
+      },
+      {
+        "frame_index": 378,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 21% from median 0.226"
+      },
+      {
+        "frame_index": 379,
+        "joint": "RightWrist",
+        "kind": "bone_length",
+        "detail": "length 0.188 deviates 17% from median 0.226"
+      },
+      {
+        "frame_index": 366,
+        "joint": "LeftAnkle",
+        "kind": "bone_length",
+        "detail": "length 0.303 deviates 16% from median 0.359"
+      },
+      {
+        "frame_index": 20,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.137 deviates 16% from median 0.162"
+      },
+      {
+        "frame_index": 21,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.135 deviates 17% from median 0.162"
+      },
+      {
+        "frame_index": 22,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 17% from median 0.162"
+      },
+      {
+        "frame_index": 23,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 24,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 25,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 17% from median 0.162"
+      },
+      {
+        "frame_index": 26,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.137 deviates 15% from median 0.162"
+      },
+      {
+        "frame_index": 56,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 57,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 58,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 21% from median 0.162"
+      },
+      {
+        "frame_index": 59,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 22% from median 0.162"
+      },
+      {
+        "frame_index": 60,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 23% from median 0.162"
+      },
+      {
+        "frame_index": 61,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 23% from median 0.162"
+      },
+      {
+        "frame_index": 62,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 23% from median 0.162"
+      },
+      {
+        "frame_index": 63,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 23% from median 0.162"
+      },
+      {
+        "frame_index": 64,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.162"
+      },
+      {
+        "frame_index": 65,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 66,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.138 deviates 15% from median 0.162"
+      },
+      {
+        "frame_index": 93,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 94,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 95,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 96,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 97,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 98,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 99,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 100,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 101,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 102,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.135 deviates 16% from median 0.162"
+      },
+      {
+        "frame_index": 131,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.137 deviates 16% from median 0.162"
+      },
+      {
+        "frame_index": 132,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 133,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 134,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 22% from median 0.162"
+      },
+      {
+        "frame_index": 135,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 23% from median 0.162"
+      },
+      {
+        "frame_index": 136,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 22% from median 0.162"
+      },
+      {
+        "frame_index": 137,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 21% from median 0.162"
+      },
+      {
+        "frame_index": 138,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 139,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 170,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 171,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 172,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 173,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 174,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 175,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 176,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.133 deviates 18% from median 0.162"
+      },
+      {
+        "frame_index": 208,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.135 deviates 17% from median 0.162"
+      },
+      {
+        "frame_index": 209,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 21% from median 0.162"
+      },
+      {
+        "frame_index": 210,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 24% from median 0.162"
+      },
+      {
+        "frame_index": 211,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 22% from median 0.162"
+      },
+      {
+        "frame_index": 212,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 213,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 16% from median 0.162"
+      },
+      {
+        "frame_index": 242,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 243,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 21% from median 0.162"
+      },
+      {
+        "frame_index": 244,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 27% from median 0.162"
+      },
+      {
+        "frame_index": 245,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.108 deviates 34% from median 0.162"
+      },
+      {
+        "frame_index": 246,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.098 deviates 40% from median 0.162"
+      },
+      {
+        "frame_index": 247,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.096 deviates 41% from median 0.162"
+      },
+      {
+        "frame_index": 248,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.099 deviates 39% from median 0.162"
+      },
+      {
+        "frame_index": 249,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.108 deviates 33% from median 0.162"
+      },
+      {
+        "frame_index": 250,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 25% from median 0.162"
+      },
+      {
+        "frame_index": 251,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 17% from median 0.162"
+      },
+      {
+        "frame_index": 279,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.134 deviates 17% from median 0.162"
+      },
+      {
+        "frame_index": 280,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 281,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 25% from median 0.162"
+      },
+      {
+        "frame_index": 282,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.109 deviates 33% from median 0.162"
+      },
+      {
+        "frame_index": 283,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.104 deviates 36% from median 0.162"
+      },
+      {
+        "frame_index": 284,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.105 deviates 35% from median 0.162"
+      },
+      {
+        "frame_index": 285,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.112 deviates 31% from median 0.162"
+      },
+      {
+        "frame_index": 286,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 26% from median 0.162"
+      },
+      {
+        "frame_index": 287,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 317,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.135 deviates 17% from median 0.162"
+      },
+      {
+        "frame_index": 318,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 22% from median 0.162"
+      },
+      {
+        "frame_index": 319,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 27% from median 0.162"
+      },
+      {
+        "frame_index": 320,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.110 deviates 32% from median 0.162"
+      },
+      {
+        "frame_index": 321,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.100 deviates 38% from median 0.162"
+      },
+      {
+        "frame_index": 322,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.104 deviates 36% from median 0.162"
+      },
+      {
+        "frame_index": 323,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 29% from median 0.162"
+      },
+      {
+        "frame_index": 324,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 22% from median 0.162"
+      },
+      {
+        "frame_index": 325,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 16% from median 0.162"
+      },
+      {
+        "frame_index": 353,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 19% from median 0.162"
+      },
+      {
+        "frame_index": 354,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 24% from median 0.162"
+      },
+      {
+        "frame_index": 355,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.116 deviates 29% from median 0.162"
+      },
+      {
+        "frame_index": 356,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.110 deviates 32% from median 0.162"
+      },
+      {
+        "frame_index": 357,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.106 deviates 35% from median 0.162"
+      },
+      {
+        "frame_index": 358,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.106 deviates 35% from median 0.162"
+      },
+      {
+        "frame_index": 359,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.113 deviates 30% from median 0.162"
+      },
+      {
+        "frame_index": 360,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 26% from median 0.162"
+      },
+      {
+        "frame_index": 361,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 21% from median 0.162"
+      },
+      {
+        "frame_index": 362,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.137 deviates 16% from median 0.162"
+      },
+      {
+        "frame_index": 391,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.136 deviates 16% from median 0.162"
+      },
+      {
+        "frame_index": 392,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 20% from median 0.162"
+      },
+      {
+        "frame_index": 393,
+        "joint": "LeftToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 23% from median 0.162"
+      },
+      {
+        "frame_index": 0,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 1,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 2,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 3,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 4,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 5,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 6,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 14,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 15,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 16,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 17,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 18,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 19,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 52,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 53,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 54,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 55,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 56,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 57,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 90,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 91,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 92,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 93,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 94,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 95,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 115,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 116,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 117,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 118,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 119,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 120,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 128,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 129,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.187 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 130,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 131,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 132,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 133,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 134,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 155,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.130 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 156,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 157,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.132 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 166,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 167,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 168,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.190 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 169,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.188 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 170,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 171,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 172,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 187,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 188,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 189,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 190,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 191,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 192,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 193,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 194,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 195,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.131 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 203,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 204,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 205,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 206,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 207,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 208,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 223,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.127 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 224,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 225,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 226,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.114 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 227,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.114 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 228,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 229,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.116 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 230,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 231,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 232,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 239,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 240,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 241,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.183 deviates 18% from median 0.155"
+      },
+      {
+        "frame_index": 242,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 243,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 260,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 261,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 262,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 263,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 264,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 265,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 266,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 267,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 268,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 276,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 277,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 278,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 279,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.185 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 280,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 297,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 298,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.119 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 299,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.117 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 300,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.116 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 301,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 302,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.115 deviates 26% from median 0.155"
+      },
+      {
+        "frame_index": 303,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.116 deviates 25% from median 0.155"
+      },
+      {
+        "frame_index": 304,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 305,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.126 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 334,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 335,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 336,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 337,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 338,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.117 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 339,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.118 deviates 24% from median 0.155"
+      },
+      {
+        "frame_index": 340,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.120 deviates 23% from median 0.155"
+      },
+      {
+        "frame_index": 341,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.124 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 342,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 349,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.184 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 350,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 351,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.187 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 352,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.186 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 353,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 371,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.129 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 372,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 19% from median 0.155"
+      },
+      {
+        "frame_index": 373,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.123 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 374,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.122 deviates 21% from median 0.155"
+      },
+      {
+        "frame_index": 375,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 376,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.121 deviates 22% from median 0.155"
+      },
+      {
+        "frame_index": 377,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.125 deviates 20% from median 0.155"
+      },
+      {
+        "frame_index": 378,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.128 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 387,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 15% from median 0.155"
+      },
+      {
+        "frame_index": 388,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.180 deviates 16% from median 0.155"
+      },
+      {
+        "frame_index": 389,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 390,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.182 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 391,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.181 deviates 17% from median 0.155"
+      },
+      {
+        "frame_index": 392,
+        "joint": "RightToe",
+        "kind": "bone_length",
+        "detail": "length 0.179 deviates 16% from median 0.155"
+      }
+    ],
+    "notes": []
+  },
+  "improvement_summary": {
+    "jitter_reduction_pct": 75.33979758403144,
+    "discontinuity_reduction_pct": 100.0,
+    "foot_sliding_reduction_pct": 40.465811099238685,
+    "constraint_violation_reduction_pct": 14.634146341463413,
+    "mean_bone_length_cv_before": 0.046992455077651846,
+    "mean_bone_length_cv_after": 0.04013352338211891
+  }
+}

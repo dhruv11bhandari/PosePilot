@@ -1,0 +1,15 @@
+# See documentation/CONTRIBUTING.md for why mediapipe is pinned to 0.10.15 (bundles its model
+# in the wheel, needs no network access at runtime) rather than a newer release.
+mediapipe==0.10.15
+numpy<2
+opencv-python-headless>=4.9
+scipy>=1.11
+torch>=2.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+python-multipart>=0.0.9
+pygltflib>=1.16
+bvh>=0.3
+pytest>=8.0
+httpx>=0.27

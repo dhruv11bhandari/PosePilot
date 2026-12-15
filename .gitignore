@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+outputs/uploads/
+outputs/*/
+!outputs/sample_run/
+*.pt
+.venv/
+.env

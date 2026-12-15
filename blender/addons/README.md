@@ -1,0 +1,1 @@
+This folder is for user-added Blender add-ons (.py files following Blender's bl_info add-on convention). PosePilot itself ships a standalone script (../scripts/retarget_and_export.py) rather than a formal installable add-on, to keep running it a one-command affair (see that script's own header). Packaging it as a proper add-on is a reasonable next step.

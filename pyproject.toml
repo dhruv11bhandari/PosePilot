@@ -1,0 +1,10 @@
+[project]
+name = "posepilot"
+version = "0.1.0"
+description = "AI-powered motion capture and intelligent animation retargeting system."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: real integration tests against an actual video / the API"]

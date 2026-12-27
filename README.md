@@ -59,7 +59,6 @@ result = run_pipeline('../sample_data/sample_jogging.mp4')
 print(result.improvement)
 "
 ```
-
 ### Tests
 ```bash
 PYTHONPATH=backend python3 -m pytest tests/ -v
